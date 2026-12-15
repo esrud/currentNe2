@@ -1531,11 +1531,11 @@ int main(int argc, char *argv[]) {
     maxdistanceindx = int(maxdistance / increMorgans);
     // j=int(((float(eneloc)/Ncrom)/2.0)/increMorgans);
     j = 0;
-    k = 1;
+    k = maxdistanceindx;
     while ((j < maxdistanceindx)) {
       mapdist[j] += k;
       sumadist += k;
-      ++k;
+      --k;
       ++j;
     }
     for (j = 0; j < maxdistanceindx; ++j) {

@@ -625,6 +625,7 @@ void readFile_tped(std::string fichinput1, char (&population)[MAXIND][MAXLOCI],
       }
     }
   }
+  rangocromo[ncromos] = contalines;
   if (ncromos > 1) {
     flag_chr = true;
   }
@@ -930,6 +931,7 @@ void readFile_vcf(std::string fichinput1, char (&population)[MAXIND][MAXLOCI],
       }
     }
   }
+  rangocromo[ncromos] = contalines;
   if (ncromos > 1) {
     flag_chr = true;
   }
